@@ -1,0 +1,13 @@
+# Proprietary firmware binaries, APKs, archives, and decompilation dumps
+*.apk
+*.zip
+*.rar
+*.bin
+firmwares/
+extracted/
+jadx_*/
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
